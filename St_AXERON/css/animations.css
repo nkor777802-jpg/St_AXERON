@@ -1,0 +1,63 @@
+/* Hero split-text animation styles */
+
+.hero__title.split-parent {
+  overflow: hidden;
+  display: block;
+  will-change: transform, opacity;
+}
+
+.split-word {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.split-space {
+  display: inline-block;
+  width: 0.3em;
+}
+
+.split-char {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+}
+
+.split-char__inner {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+.hero--animated .hero__content {
+  animation: none;
+}
+
+.hero--animated .hero__visual {
+  animation: none;
+  opacity: 0;
+}
+
+.hero--animated.hero--ready .hero__visual {
+  animation: fade-up 0.9s cubic-bezier(0.4, 0, 0.2, 1) 0.4s both;
+}
+
+.hero--animated .hero__subtitle,
+.hero--animated .hero__actions {
+  opacity: 0;
+}
+
+.hero--ready .hero__subtitle,
+.hero--ready .hero__actions {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero--animated .hero__subtitle,
+  .hero--animated .hero__actions {
+    opacity: 1;
+  }
+
+  .hero--animated .hero__visual {
+    opacity: 1;
+    animation: none;
+  }
+}

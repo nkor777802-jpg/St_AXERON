@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#e2e8f0"/>
+  <rect x="30" y="30" width="580" height="340" rx="6" fill="#cbd5e1" stroke="#94a3b8" stroke-width="2" stroke-dasharray="10 5"/>
+  <polygon points="320,80 420,280 220,280" fill="#64748b" opacity="0.6"/>
+  <rect x="180" y="280" width="280" height="20" fill="#475569"/>
+  <text x="320" y="340" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" fill="#475569">$>B> ?@>5:B0</text>
+</svg>
