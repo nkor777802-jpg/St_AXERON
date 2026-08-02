@@ -1,0 +1,78 @@
+:root {
+  /* Brand colors — harmonized with AXERON logo & pattern */
+  --color-primary: #1a1c1e;
+  --color-primary-light: #2d3136;
+  --color-secondary: #3d4349;
+  --color-accent: #007bff;
+  --color-accent-hover: #0056b3;
+  --color-accent-light: #339dff;
+  --color-accent-glow: rgba(0, 123, 255, 0.25);
+  --color-graphite: #4a5058;
+  --color-metal: #8a9199;
+  --color-metal-light: #c5cad0;
+
+  /* Backgrounds */
+  --color-bg: #ffffff;
+  --color-bg-alt: #f4f6f8;
+  --color-bg-dark: #1a1c1e;
+  --color-bg-hero: #141618;
+
+  /* Pattern */
+  --pattern-url: url('../images/brand/pattern.png');
+  --pattern-opacity-light: 0.035;
+  --pattern-opacity-medium: 0.06;
+  --pattern-opacity-hero: 0.08;
+
+  /* Text */
+  --color-text: #1a1c1e;
+  --color-text-muted: #5c6370;
+  --color-text-light: #ffffff;
+  --color-text-on-dark: #e8eaed;
+
+  /* Borders & shadows */
+  --color-border: #dde1e6;
+  --shadow-sm: 0 1px 3px rgba(26, 28, 30, 0.06);
+  --shadow-md: 0 6px 20px rgba(26, 28, 30, 0.08);
+  --shadow-lg: 0 16px 40px rgba(26, 28, 30, 0.12);
+  --shadow-accent: 0 4px 24px var(--color-accent-glow);
+
+  /* Typography */
+  --font-display: 'Rajdhani', 'Segoe UI', sans-serif;
+  --font-family: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 2rem;
+  --font-size-4xl: 2.5rem;
+  --font-size-5xl: 3.25rem;
+  --line-height-tight: 1.15;
+  --line-height-normal: 1.65;
+  --line-height-relaxed: 1.8;
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+
+  /* Layout */
+  --container-max: 1200px;
+  --container-narrow: 800px;
+  --header-height: 80px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 280ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+}

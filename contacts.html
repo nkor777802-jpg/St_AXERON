@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — AXERON</title>
+  <meta name="description" content="Контакты ООО «Аксерон». Телефон, email, адрес, форма обратной связи.">
+  <link rel="icon" href="brand/logo.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header"><div class="container header__inner"><a href="index.html" class="header__logo"><img src="brand/logo.png" alt="AXERON" width="160" height="40"></a><nav class="header__nav"><ul class="header__menu"><li><a href="solutions/index.html">Решения</a></li><li><a href="contacts.html">Контакты</a></li></ul><div class="header__actions"><a href="tel:+70000000000" class="header__phone">+7 (___) ___-__-__</a></div></nav><button class="header__burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button></div></header>
+  <nav class="mobile-menu" id="mobile-menu"><ul class="mobile-menu__list"><li><a href="contacts.html">Контакты</a></li></ul></nav>
+  <main id="main">
+    <section class="page-hero"><div class="container"><h1>Контакты</h1><p class="page-hero__subtitle">Свяжитесь с нами для обсуждения проекта роботизации</p></div></section>
+    <section class="section"><div class="container"><div class="two-col">
+      <div>
+        <img src="brand/logo.png" alt="AXERON" style="max-width:200px;margin-bottom:var(--space-xl)">
+        <table class="spec-table">
+          <tr><td>Юридическое наименование</td><td>ООО «Аксерон»</td></tr>
+          <tr><td>Публичный бренд</td><td>AXERON</td></tr>
+          <tr><td>Телефон</td><td><a href="tel:+70000000000">+7 (___) ___-__-__</a></td></tr>
+          <tr><td>Email</td><td><a href="mailto:info@example.ru">info@example.ru</a></td></tr>
+          <tr><td>Адрес</td><td>Адрес будет указан позже</td></tr>
+          <tr><td>Режим работы</td><td>Пн–Пт: 9:00–18:00 (МСК)</td></tr>
+        </table>
+        <div class="map-placeholder" style="margin-top:var(--space-xl)">Место для подключения карты<br><small>Яндекс.Карты / Google Maps</small></div>
+        <p class="demo-notice" style="margin-top:var(--space-lg)">Контактные данные и реквизиты — placeholder. Заменить перед публикацией.</p>
+      </div>
+      <div id="form">
+        <h2 id="audit">Форма обратной связи</h2>
+        <div class="form__success">Спасибо! Сообщение принято.</div>
+        <form class="form" data-validate>
+          <div class="form__group"><label class="form__label form__label--required" for="name">Имя</label><input class="form__input" type="text" id="name" name="name" required><span class="form__error"></span></div>
+          <div class="form__group"><label class="form__label" for="company">Компания</label><input class="form__input" type="text" id="company" name="company"></div>
+          <div class="form__group"><label class="form__label form__label--required" for="phone">Телефон</label><input class="form__input" type="tel" id="phone" name="phone" required><span class="form__error"></span></div>
+          <div class="form__group"><label class="form__label form__label--required" for="email">Email</label><input class="form__input" type="email" id="email" name="email" required><span class="form__error"></span></div>
+          <div class="form__group"><label class="form__label" for="type">Тип обращения</label><select class="form__select" id="type" name="type"><option>Обсудить проект</option><option>Заказать аудит</option><option>Предварительный расчёт</option><option>Коммерческое предложение</option><option>Сервис</option></select></div>
+          <div class="form__group"><label class="form__label form__label--required" for="message">Сообщение</label><textarea class="form__textarea" id="message" name="message" required></textarea><span class="form__error"></span></div>
+          <div class="form__group"><label class="form__label" for="file">Прикрепить файл</label><input class="form__input" type="file" id="file" name="file" accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png,.webp,.zip"><span class="form__error"></span></div>
+          <div class="form__group"><label class="form__checkbox"><input type="checkbox" name="consent" required><span>Я согласен на <a href="personal-data-consent.html">обработку персональных данных</a></span></label><span class="form__error"></span></div>
+          <button type="submit" class="btn btn--primary btn--block">Отправить</button>
+        </form>
+      </div>
+    </div></div></section>
+  </main>
+  <footer class="footer"><div class="container"><div class="footer__bottom"><span>© 2026 ООО «Аксерон»</span><div class="footer__legal"><a href="privacy.html">Политика конфиденциальности</a><a href="personal-data-consent.html">Согласие на обработку ПДн</a></div></div></div></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
