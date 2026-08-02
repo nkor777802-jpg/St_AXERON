@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
-  <rect width="640" height="400" fill="#e2e8f0"/>
-  <rect x="30" y="30" width="580" height="340" rx="6" fill="#cbd5e1" stroke="#94a3b8" stroke-width="2" stroke-dasharray="10 5"/>
-  <circle cx="320" cy="160" r="50" fill="#64748b"/>
-  <rect x="270" y="210" width="100" height="80" rx="4" fill="#64748b"/>
-  <line x1="200" y1="290" x2="440" y2="290" stroke="#94a3b8" stroke-width="3"/>
-  <text x="320" y="340" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" fill="#475569">$>B> ?@><KH;5==>3> @>1>B0</text>
-</svg>
